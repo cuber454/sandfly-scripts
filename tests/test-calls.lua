@@ -318,7 +318,7 @@ end
 
 -- Строка уведомления в шторке: узлы помечены пакетом SystemUI, имя приложения
 -- лежит в отдельном app_name_text, кнопки — android:id/action0. Форма взята из
--- живого дерева 04.12.2026 18:50 (evidence\calls\shade-now.txt).
+-- живого дерева 04.12.2026 18:50.
 local function shadeWithNotification(appName, answerTitle, hangTitle, answerPkg)
   local answer = node({ id = 'android:id/action0', text = answerTitle, contentDescription = answerTitle,
     clickable = true, packageName = answerPkg, clickWorks = true, answersCall = true,
@@ -498,7 +498,7 @@ check('слайдер: был составной жест', #GESTURES >= 3, true
 check('слайдер: были составные жесты', #GESTURES >= 5, true)
 
 -- Сценарий 7в: подсказка нарисованного слайдера (как в WhatsApp у скрипта
--- для 解说): узел «Проведите вверх», тянем вверх — и появляется красная кнопка.
+-- для другого диктора): узел «Проведите вверх», тянем вверх — и появляется красная кнопка.
 local knob = node({ contentDescription = 'Проведите вверх', clickable = true,
   packageName = 'com.whatsapp', swipeWorks = true, answersCall = true,
   bounds = { left = 200, top = 1900, right = 1040, bottom = 2400 } })
